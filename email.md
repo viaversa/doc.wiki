@@ -1,3 +1,4 @@
+[Hands-on: implementing SPF, DKIM and DMARC in Postfix](https://www.sidn.nl/en/modern-internet-standards/hands-on-implementing-spf-dkim-and-dmarc-in-postfix)
 
 После разворачивания сервера нужно убедится что PTR записью о хосте сущестувет:
 
